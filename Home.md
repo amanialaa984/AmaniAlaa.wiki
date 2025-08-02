@@ -8,4 +8,5 @@ Welcome to the amanialaa984 wiki!
 الحساب الرسمي والمعتمد
 
 [الموقع الرسمي ](https://amanialaa.simdif.com)
+
 [السينما كوم ](https://elcinema.com/person/2130120/)
